@@ -1,14 +1,23 @@
+<div align="center">
+
 # Hi, I'm KylinStar 👋
 
-> A builder in progress — learning in public, building in the cloud.
+### A builder in progress — learning in public, building in the cloud.
 
-这是我的个人介绍仓库。  
-它不是一份“已经很厉害”的展示页，
-而是一个**从今天开始持续成长的起点**。
+![Cloud](https://img.shields.io/badge/Cloud-Building-blue?style=flat-square)
+![AI](https://img.shields.io/badge/AI-Learning-purple?style=flat-square)
+![Automation](https://img.shields.io/badge/Automation-In%20Progress-green?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Day%201-orange?style=flat-square)
+
+</div>
 
 ---
 
 ## 🌱 About Me
+
+这是我的个人介绍仓库。  
+它不是一份“已经很厉害”的展示页，
+而是一个 **从今天开始持续成长的起点**。
 
 我正在从 0 到 1 搭建属于自己的技术体系，当前主要围绕：
 
@@ -32,21 +41,7 @@
 
 ---
 
-## 🧭 This Repository Will Grow With Me
-
-这个仓库后续会逐步成长为：
-
-- **README**：个人主页与阶段定位
-- **projects/**：我的项目、实验与练习
-- **docs/**：学习记录、方案沉淀、踩坑笔记
-- **about/**（后续可加）：更完整的个人介绍
-
-它不会一步到位，
-但会一点一点，越来越像我自己。
-
----
-
-## 📌 Current Direction
+## 🧭 Current Direction
 
 - Multi-Agent Systems
 - Cloud-native Dev Workflow
@@ -55,7 +50,32 @@
 
 ---
 
-## ✨ My Current Mindset
+## 🛠 Tech Focus
+
+```text
+Cloud         ████████░░
+AI / Agent    ███████░░░
+Automation    ██████░░░░
+Build in Pub  ███████░░░
+```
+
+---
+
+## 📂 Repository Roadmap
+
+这个仓库后续会逐步成长为：
+
+- **README**：个人主页与阶段定位
+- **projects/**：我的项目、实验与练习
+- **docs/**：学习记录、方案沉淀、踩坑笔记
+- **about/**：更完整的个人介绍（后续补充）
+
+它不会一步到位，
+但会一点一点，越来越像我自己。
+
+---
+
+## ✨ Current Mindset
 
 与其等待“准备好了再开始”，
 不如从现在开始，把每一步都算作积累。
@@ -71,4 +91,8 @@
 
 ---
 
+<div align="center">
+
 _Started today. Built step by step._
+
+</div>
